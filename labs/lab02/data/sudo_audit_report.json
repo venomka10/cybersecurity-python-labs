@@ -1,0 +1,113 @@
+{
+  "log_file": "labs\\lab02\\data\\data_v15\\sudo.log",
+  "total_commands": 12,
+  "skipped_lines": 0,
+  "root_executions": 10,
+  "alert_rules": [
+    "chmod 777",
+    "nc",
+    "nmap",
+    "dd",
+    "/etc/shadow"
+  ],
+  "alerts_count": 7,
+  "alerts": [
+    {
+      "timestamp": "2026-09-27T09:20:00+03:00",
+      "user": "carol",
+      "tty": "pts/2",
+      "target_user": "root",
+      "command": "/usr/bin/chmod 777 /srv/share",
+      "matched_rules": [
+        "chmod 777"
+      ]
+    },
+    {
+      "timestamp": "2026-09-27T09:30:00+03:00",
+      "user": "carol",
+      "tty": "pts/2",
+      "target_user": "root",
+      "command": "/usr/bin/nc -lvp 4444",
+      "matched_rules": [
+        "nc"
+      ]
+    },
+    {
+      "timestamp": "2026-09-27T09:32:00+03:00",
+      "user": "carol",
+      "tty": "pts/2",
+      "target_user": "root",
+      "command": "/usr/bin/nmap -sS 10.0.0.0/24",
+      "matched_rules": [
+        "nmap"
+      ]
+    },
+    {
+      "timestamp": "2026-09-27T10:00:00+03:00",
+      "user": "dave",
+      "tty": "pts/3",
+      "target_user": "root",
+      "command": "/usr/bin/dd if=/dev/zero of=/tmp/test.img bs=1M count=10",
+      "matched_rules": [
+        "dd"
+      ]
+    },
+    {
+      "timestamp": "2026-09-27T10:10:00+03:00",
+      "user": "dave",
+      "tty": "pts/3",
+      "target_user": "root",
+      "command": "/usr/bin/vim /etc/shadow",
+      "matched_rules": [
+        "/etc/shadow"
+      ]
+    },
+    {
+      "timestamp": "2026-09-27T12:00:00+03:00",
+      "user": "carol",
+      "tty": "pts/2",
+      "target_user": "root",
+      "command": "/usr/bin/chmod 777 /tmp/public",
+      "matched_rules": [
+        "chmod 777"
+      ]
+    },
+    {
+      "timestamp": "2026-09-27T12:05:00+03:00",
+      "user": "carol",
+      "tty": "pts/2",
+      "target_user": "root",
+      "command": "/usr/bin/nc 203.0.113.10 9001",
+      "matched_rules": [
+        "nc"
+      ]
+    }
+  ],
+  "top_users": [
+    {
+      "user": "carol",
+      "total_commands": 5,
+      "high_risk_commands": 5
+    },
+    {
+      "user": "alice",
+      "total_commands": 3,
+      "high_risk_commands": 0
+    },
+    {
+      "user": "dave",
+      "total_commands": 2,
+      "high_risk_commands": 2
+    },
+    {
+      "user": "bob",
+      "total_commands": 1,
+      "high_risk_commands": 0
+    },
+    {
+      "user": "eve",
+      "total_commands": 1,
+      "high_risk_commands": 0
+    }
+  ]
+}
