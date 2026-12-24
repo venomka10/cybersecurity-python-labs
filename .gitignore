@@ -1,9 +1,8 @@
-<<<<<<< HEAD
 .venv/
 __pycache__/
 .ruff_cache/
 *.pyc
-=======
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -227,4 +226,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
->>>>>>> 5339d72cae8b4de2fc6f2b2fd21cc1c0bc5230ea
+
